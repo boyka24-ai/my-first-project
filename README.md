@@ -1,2 +1,5 @@
-# my-first-project
-My first GitHub project 
+# My First Project
+
+Hello World!
+
+I am learning Programming and AI. 
