@@ -1,13 +1,19 @@
 
-num1 = float(input("Enter first number: "))
-num2 = float(input("Enter second number: "))
+num1 = float(input("First number: "))
+num2 = float(input("Second number: "))
 
-print("Addition:", num1 + num2)
-print("Subtraction:", num1 - num2)
-print("Multiplication:", num1 * num2)
+operation = input("Choose +, -, *, /: ")
 
-if num2 != 0:
-    print("Division:", num1 / num2)
+if operation == "+":
+    print(num1 + num2)
+elif operation == "-":
+    print(num1 - num2)
+elif operation == "*":
+    print(num1 * num2)
+elif operation == "/":
+    if num2 != 0:
+        print(num1 / num2)
+    else:
+        print("Cannot divide by zero")
 else:
-    print("Cannot divide by zero")
-
+    print("Invalid operation")
